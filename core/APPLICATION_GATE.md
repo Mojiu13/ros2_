@@ -1,6 +1,6 @@
 # APPLICATION GATE｜最低可投递标准
 
-Gate 只判断能否证明已走通一个可信 ROS2 机械臂应用项目，不判断是否完成全部机器人知识。DLC 完全不是 Gate prerequisite。
+Gate 只判断能否证明已走通一个可信 ROS2 机械臂应用项目，不判断是否完成全部机器人知识。DLC、FOUNDATION、RESEARCH 完全不是 Gate prerequisite。AI 辅助实现合法；验收学习者的工程判断、代码/配置理解、代表性修改、故障定位与真实验证能力，不以手写代码数量或 API 记忆为标准。
 
 ## 通过位置
 
@@ -19,9 +19,13 @@ Gate 只判断能否证明已走通一个可信 ROS2 机械臂应用项目，不
 - DELIVERY-01：6–10 个 meaningful test cases、1–3 个 automated smoke tests、最小 README/design/diagram/interface/TEST_REPORT/limitations。
 - `docs/MINIMUM_RESUME_EVIDENCE.md`：Project A/B 各 2–3 条真实 bullet 和 GitHub 入口。
 
+## V2 证据复用
+
+同一真实案例可满足多个模块的相应要求，引用原路径并按新验收目标复验；不重复搭建或刷同构案例。报告含简明 AI 协作/审查/验证记录（适用时），不另加文档。仿真证据明确标为仿真，不宣称真机经验；真机无设备不阻塞本 Gate，但真实岗位明确要求时优先 DLC-HARDWARE。
+
 ## 明确不要求
 
-DLC（但不包括 CORE Required Supporting Knowledge）、完整测试工程、完整文档体系、QoS/Lifecycle、advanced controller、retry/recovery、deep Docker、advanced robotics math、大型面试题库。
+DLC、FOUNDATION、RESEARCH（但不包括 CORE Required Supporting Knowledge）、完整测试工程、完整文档体系、QoS/Lifecycle、advanced controller、retry/recovery、deep Docker、advanced robotics math、大型面试题库。
 
 ## Gate 后
 

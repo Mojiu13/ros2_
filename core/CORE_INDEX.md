@@ -1,4 +1,6 @@
-# CORE INDEX
+# CORE INDEX V2｜就业优先
+
+所有模块遵循 [掌握深度与 AI 协作](MASTERY_AND_AI.md)。工具最低会用，关键代码与系统能解释、修改、排错和验证；长期推导与研发另见 [FOUNDATION](../foundation/FOUNDATION_INDEX.md)、[RESEARCH](../research/RESEARCH_INDEX.md)。不新增求职前必修模块。
 
 判断标准不再只是“它是不是 ROS 主技能”，而是：
 

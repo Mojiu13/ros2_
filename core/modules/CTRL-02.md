@@ -2,6 +2,12 @@
 
 > CORE TO APPLY · 工作量 L
 
+## V2 学习与验收重点
+
+L3–4 轨迹契约。AI 提供 CLI/client；学习者预测 joint order、time_from_start、误差和终态，理解期望与实际状态、插值的用途（不推导公式），以实际反馈证实运动而非只看 accepted。按现有 A1/A2 baseline 复用证据。
+
+遵循 [V2 掌握深度与 AI 协作](../MASTERY_AND_AI.md)；原有必要实践与真实证据不减少，代码/配置允许由 AI 生成，非必要提升不成为 Gate。
+
 ## Core Skill
 
 先用 A1 理解轨迹契约，再在成熟 A2 上证明 MoveIt 之前的控制链独立正常。

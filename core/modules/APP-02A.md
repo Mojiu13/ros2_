@@ -2,6 +2,12 @@
 
 > CORE TO APPLY · 工作量 M
 
+## V2 学习与验收重点
+
+L4 异常与可靠性。AI 生成错误处理；学习者先预测 cancel/timeout/下游不可用的终态、实际停止与资源释放，审查并验证竞态风险、唯一终态及错误传播。仿真验证，不把 cancel accepted 等同于停止；深入并发留 F-COMPUTER/DLC。
+
+遵循 [V2 掌握深度与 AI 协作](../MASTERY_AND_AI.md)；原有必要实践与真实证据不减少，代码/配置允许由 AI 生成，非必要提升不成为 Gate。
+
 ## Core Skill
 
 让 TaskNode 在失败路径上也能正确结束，这是 Action 应用最低可靠性。

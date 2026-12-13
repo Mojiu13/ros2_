@@ -1,4 +1,4 @@
-# LEARNING STATUS｜CORE + DLC
+# LEARNING STATUS V2｜CORE + DLC + FOUNDATION + RESEARCH
 
 当前状态：Not Started。起点：`ENV-01`。
 
@@ -61,3 +61,7 @@ DLC LOCKED。仅记录明确触发和进入的 DLC；未学 DLC 不是欠债，R
 | DLC-ROBOT-MATH | Locked | — |
 | DLC-ROS-MIDDLEWARE | Locked | — |
 | DLC-MOVEIT-INTERNALS | Locked | — |
+
+## FOUNDATION / RESEARCH（独立可选）
+
+尚未开始；按明确选择记录模块 ID、进度与证据。两条路线不计入 CORE/Gate，不是欠债。入口：`foundation/FOUNDATION_INDEX.md`、`research/RESEARCH_INDEX.md`。

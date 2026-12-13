@@ -1,4 +1,4 @@
-# Final Audit｜CORE Supporting Knowledge Boundary
+# V1 历史审计｜CORE Supporting Knowledge Boundary
 
 | 检查项 | 结果 | 依据 |
 |---|---|---|
@@ -21,3 +21,11 @@
 | Module Report 跨聊天闭环 | Pass | 所有 CORE 强制固定路径报告；状态表、协议、提示词、面试规则和 Gate 一致执行。 |
 
 结论：CORE 已包含走通主线所需的必要辅助知识；DLC 仅保留非阻塞深化内容。
+
+## V2 文档审计（非运行验收）
+
+- 已逐一审核 18 个 CORE，保留原有编号、依赖、练习与 Gate 位置；各模块新增具体 AI 协作/掌握深度，不新增求职前必修。
+- 保留必要辅助知识；理论深化、源码和科研可选；FOUNDATION/RESEARCH 各自有索引、模块与教学模板。
+- README、协议、CORE 提示词、面试、Gate、状态与报告模板统一 AI 原生原则；禁止 AI 代答和伪造证据。
+- DBG/DELIVERY 可复用已有满足要求的真实证据，避免重复；保留项目 A/B 最低验收。
+- 学习状态未更改；未运行机器人、未验证本机环境或岗位匹配。这是课程结构审计，不是学员能力验收。

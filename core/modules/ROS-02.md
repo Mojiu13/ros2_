@@ -2,6 +2,12 @@
 
 > CORE TO APPLY · 工作量 L
 
+## V2 学习与验收重点
+
+L3 代码与生命周期、L4 小修改。AI 生成三包和跨语言最小示例；按功能段解释构建、callback、goal handle、cancel 与结果。学习者审查并修改一个关键分支，验证实际行为。无需从空白手写或重复两套 demo；必要时解释阻塞、资源生命周期与并发风险，完整内部机制留 DLC。
+
+遵循 [V2 掌握深度与 AI 协作](../MASTERY_AND_AI.md)；原有必要实践与真实证据不减少，代码/配置允许由 AI 生成，非必要提升不成为 Gate。
+
 ## Core Skill
 
 建立真实 ROS 编程能力，并在 TaskNode 前掌握最小 Action。
@@ -49,7 +55,7 @@ ROS-01
 
 ## Exit Criteria
 
-能独立建包和接口；C++/Python 通过同一接口通信；最小 Action 生命周期可运行和解释。
+能借助 AI/文档建立、审查与验证包和接口；C++/Python 通过同一接口通信；最小 Action 生命周期可运行和解释。
 
 还必须能无提示解释本模块的 Required Supporting Knowledge，并满足下方完成记录与模块面试要求。
 

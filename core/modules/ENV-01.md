@@ -2,6 +2,12 @@
 
 > CORE TO APPLY · 工作量 L
 
+## V2 学习与验收重点
+
+L2 工具、L3 边界。AI 生成 Dockerfile/Compose/entrypoint；学习者能判断宿主/容器、挂载、UID/GID、overlay，并核对删除重建后的真实结果。只做一个代表性故障，不重复安装。
+
+遵循 [V2 掌握深度与 AI 协作](../MASTERY_AND_AI.md)；原有必要实践与真实证据不减少，代码/配置允许由 AI 生成，非必要提升不成为 Gate。
+
 ## Core Skill
 
 一次搭建完整、稳定、可重建的 ros2-dev 环境，之后让 Docker 退居后台。

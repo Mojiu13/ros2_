@@ -1,4 +1,6 @@
-# DLC｜非阻塞深化扩展
+# DLC｜非阻塞专项工程深化
+
+系统化的长期理论另见 [FOUNDATION](../foundation/FOUNDATION_INDEX.md)，前沿科研另见 [RESEARCH](../research/RESEARCH_INDEX.md)。保留全部旧 DLC ID；有重叠时按目的选择并复用证据，不要求重复。
 
 DLC 只保存“当前不需要掌握”的深化知识。它们完全跳过也不会阻塞 CORE completion、Application Gate 或投递，不是以后必须全部补完的第二套课程。
 

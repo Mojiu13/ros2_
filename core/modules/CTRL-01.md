@@ -2,6 +2,12 @@
 
 > CORE TO APPLY · 工作量 L
 
+## V2 学习与验收重点
+
+L3–4 控制链。AI 生成控制配置；学习者验证 state/command、lifecycle、反馈和控制器状态，解释目标、测量、误差、反馈及 PID 的用途直觉（仅当前配置涉及时解释最小参数）；不新增 PID 调参课程。深化见 F-CONTROL/DLC-CONTROL。
+
+遵循 [V2 掌握深度与 AI 协作](../MASTERY_AND_AI.md)；原有必要实践与真实证据不减少，代码/配置允许由 AI 生成，非必要提升不成为 Gate。
+
 ## Core Skill
 
 让模型从可仿真升级为可控制，保留机械臂主线必需的控制接口。
@@ -29,7 +35,7 @@ SIM-01
 
 ## Minimum Theory
 
-讲清接口、组件、最低 lifecycle 与闭环；PID、实时内部、update loop、ResourceManager 和 controller 源码进入 DLC。
+讲清接口、组件、最低 lifecycle 与闭环；PID 深入分析与调参、实时内部、update loop、ResourceManager 和 controller 源码进入 DLC。
 
 ## Fault / Debug
 

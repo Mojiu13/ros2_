@@ -41,3 +41,11 @@ ros2_/
 ~~~
 
 当前只创建课程、索引、报告规则和模板；运行证据、模块报告与代码必须在学习时真实产生，不预造。每个报告固定保存到 `docs/modules/<CORE_ID>/MODULE_REPORT.md`。
+
+## V2 扩展结构（以本段为准）
+
+- `core/MASTERY_AND_AI.md`：CORE 掌握深度与 AI 协作。
+- `foundation/FOUNDATION_INDEX.md`、`foundation/modules/`：长期基础，独立任选。
+- `research/RESEARCH_INDEX.md`、`research/modules/`：科研方向，独立任选。
+- `prompts/FOUNDATION_TEACHING_PROMPT_TEMPLATE.md`、`prompts/RESEARCH_TEACHING_PROMPT_TEMPLATE.md`：独立教学入口。
+- `docs/V2_REFACTOR.md`：迁移决策与验收边界。

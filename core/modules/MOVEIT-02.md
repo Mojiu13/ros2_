@@ -2,6 +2,12 @@
 
 > CORE TO APPLY · 工作量 L
 
+## V2 学习与验收重点
+
+L4 规划执行。AI 生成 C++ 节点和 Python 工具；学习者审查 start state、frame、目标、空轨迹、错误和执行检查，修改一处核心分支，独立区分 planning/execution 并验证。无需默写 MoveIt API。
+
+遵循 [V2 掌握深度与 AI 协作](../MASTERY_AND_AI.md)；原有必要实践与真实证据不减少，代码/配置允许由 AI 生成，非必要提升不成为 Gate。
+
 ## Core Skill
 
 把 GUI 成功转换为能形成项目证据的应用代码。

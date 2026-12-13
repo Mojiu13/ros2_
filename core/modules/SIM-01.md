@@ -2,6 +2,12 @@
 
 > CORE TO APPLY · 工作量 M
 
+## V2 学习与验收重点
+
+L3 物理现象。AI 生成配置；学习者先预测 mass/inertia、damping、collision 的代表性变化，再运行对照。原有 2–3 个实验不扩大；惯性推导见 F-DYNAMICS。
+
+遵循 [V2 掌握深度与 AI 协作](../MASTERY_AND_AI.md)；原有必要实践与真实证据不减少，代码/配置允许由 AI 生成，非必要提升不成为 Gate。
+
 ## Core Skill
 
 让 A1 从可视模型变成稳定可仿真的模型。

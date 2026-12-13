@@ -2,6 +2,12 @@
 
 > CORE TO APPLY · 工作量 M
 
+## V2 学习与验收重点
+
+L3 通信。AI 提供 CLI 示例；学习者按场景选接口、预测端点缺失行为，用图和 CLI 证据验证，不背命令列表。
+
+遵循 [V2 掌握深度与 AI 协作](../MASTERY_AND_AI.md)；原有必要实践与真实证据不减少，代码/配置允许由 AI 生成，非必要提升不成为 Gate。
+
 ## Core Skill
 
 先会观察 ROS 系统并为 topic/service/action 选择正确接口。

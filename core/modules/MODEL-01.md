@@ -2,6 +2,12 @@
 
 > CORE TO APPLY · 工作量 L
 
+## V2 学习与验收重点
+
+L3 模型/坐标。AI 生成 MiniArm URDF/Xacro；学习者解释各字段、预测并修改一个 origin/axis/frame，核对 TF/RViz。刚体变换、单位、旋转方向、FK 最低直觉保留；仅需要时做简单坐标例子，不要求矩阵推导、DH 或 Jacobian 推导。深化见 F-KINEMATICS。
+
+遵循 [V2 掌握深度与 AI 协作](../MASTERY_AND_AI.md)；原有必要实践与真实证据不减少，代码/配置允许由 AI 生成，非必要提升不成为 Gate。
+
 ## Core Skill
 
 用简单 A1 模型亲手理解机器人模型、坐标与最低运动学直觉。
@@ -27,7 +33,7 @@ SYS-01
 
 ## Core Practice
 
-从零创建 2–3 DOF MiniArm；完成 link/joint/origin/axis/limit、基础 Xacro、robot_state_publisher、TF、RViz；通过实验理解 DOF、joint/task space、pose/frame/transform、RPY/quaternion、PoseStamped/frame_id 和 FK 直觉。
+借助 AI 创建 2–3 DOF MiniArm；完成 link/joint/origin/axis/limit、基础 Xacro、robot_state_publisher、TF、RViz；通过实验理解 DOF、joint/task space、pose/frame/transform、RPY/quaternion、PoseStamped/frame_id 和 FK 直觉。
 
 ## Minimum Theory
 

@@ -4,6 +4,10 @@ Must Learn Along CORE 表示这些辅助能力要在整条 CORE 路线中逐步�
 
 这些能力按第一次真实服务某个 CORE module 的位置 Just-In-Time 教学：当前实践马上需要、缺少理解会导致纯复制，且存在可验证实践时，才解释、亲手使用并按 Minimum Sufficient Depth 验收。未在当前模块使用的 Embedded Skill，不得仅因为最终属于 CORE 就提前强制学习。
 
+## V2 最小掌握深度
+
+工具操作默认 L2；能够借助 AI/速查完成操作、读懂参数、识别风险和验证生效。不要求背命令或从零手写配置。权限、构建/overlay、依赖、通信接口和故障定位的因果关系至少 L3；只在当下需要时教。必要 C++/Python 机制（生命周期、回调、线程安全、错误传播）随代码首次使用讲解，代表性局部修改，不重开语言课。系统理论深化见 ../foundation/FOUNDATION_INDEX.md。
+
 ## Must Learn Along CORE
 
 ### Linux basic

@@ -1,5 +1,7 @@
 # 整个学习计划的知识地图 + 每个章节的知识梗概
 
+> V2 注：以下为 V1 历史导览，模块顺序仍适用；“编写/亲手/独立”按新版 AI 协作规范理解，非手写要求。最新教学与验收以 [CORE 索引](../core/CORE_INDEX.md)、[掌握深度](../core/MASTERY_AND_AI.md)、[教学协议](../prompts/TEACHING_PROTOCOL.md) 为准。理论提升见 [FOUNDATION](../foundation/FOUNDATION_INDEX.md)，科研见 [RESEARCH](../research/RESEARCH_INDEX.md)，均不阻塞求职。
+
 > 面向有 C++ / Python 基础、ROS / 机器人按零基础起步的学习者。本文用于先看懂全课程，不是正式教学，不代表已完成任何实践。
 >
 > 分析日期：2026-09-15。仓库：`Mojiu13/ros2_`；依据快照：[`73018ac`](https://github.com/Mojiu13/ros2_/tree/73018ac3731cb13fcea7d0cc629bcf51cc8f60f7)。

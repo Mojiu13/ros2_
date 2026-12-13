@@ -2,6 +2,12 @@
 
 > CORE TO APPLY · 工作量 L
 
+## V2 学习与验收重点
+
+L4 验收。学习者定义 expected/actual 与关键边界，AI 生成测试和文档初稿；亲自审核断言、失败路径和真实输出。复用已有案例满足 6–10 case、1–3 smoke test；不重复测试，不新增完整 CI 或正式文档体系。
+
+遵循 [V2 掌握深度与 AI 协作](../MASTERY_AND_AI.md)；原有必要实践与真实证据不减少，代码/配置允许由 AI 生成，非必要提升不成为 Gate。
+
 ## Core Skill
 
 用最少但可信的测试和文档把项目变成可投递证据。
@@ -30,7 +36,7 @@ DBG-01
 
 ## Minimum Theory
 
-讲到能亲手设计可信 case、少量 smoke tests 和可复现文档；fixture/mocking/full gtest/pytest/launch_testing/CI/test architecture 与企业文档体系进入 DLC。
+讲到能设计并审核可信 case、少量 smoke tests 和可复现文档；fixture/mocking/full gtest/pytest/launch_testing/CI/test architecture 与企业文档体系进入 DLC。
 
 ## Fault / Debug
 

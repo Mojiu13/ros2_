@@ -2,6 +2,12 @@
 
 > CORE TO APPLY · 工作量 M
 
+## V2 学习与验收重点
+
+L2 配置、L3 生效机制。AI 生成 launch/YAML/CMake；学习者预测 remap/namespace/参数作用域并用 CLI 核实，修改一个配置；不背语法。
+
+遵循 [V2 掌握深度与 AI 协作](../MASTERY_AND_AI.md)；原有必要实践与真实证据不减少，代码/配置允许由 AI 生成，非必要提升不成为 Gate。
+
 ## Core Skill
 
 掌握真实 ROS 工作中高频的启动与配置能力。
