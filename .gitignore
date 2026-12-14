@@ -16,3 +16,9 @@ core.*
 *.swp
 *~
 .DS_Store
+
+# Local job notes, private logs and captures
+private/
+*.mcap
+*.db3
+.env
