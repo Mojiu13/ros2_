@@ -1,6 +1,6 @@
 # V3 重构与审计 · 2026-12-14
 
-**交付分支**　`curriculum/v3-ai-native`，起点为 [main 983cbe4](https://github.com/Mojiu13/ros2_/commit/983cbe4b2ceed4c188ab6dff2ccbc957d4e696ce)。本次完整读取 [任务规格](prompts/V3_CURRICULUM_REFACTOR.md)，保留原文。按用户后续调整，通用学习优先，公司定向后置。[远端提交历史](https://github.com/Mojiu13/ros2_/commits/curriculum/v3-ai-native) 可核对发布对象，最终提交号与远端回读见交付回执。未合并 main。
+**首次交付分支**　`curriculum/v3-ai-native`，起点为 [main 983cbe4](https://github.com/Mojiu13/ros2_/commit/983cbe4b2ceed4c188ab6dff2ccbc957d4e696ce)。本次完整读取 [任务规格](prompts/V3_CURRICULUM_REFACTOR.md)，保留原文。按用户后续调整，通用学习优先，公司定向后置。[远端提交历史](https://github.com/Mojiu13/ros2_/commits/curriculum/v3-ai-native) 可核对发布对象，最终提交号与远端回读见交付回执。首次交付时尚未合并 main。
 
 ## 导航与选择
 
@@ -40,6 +40,10 @@ E1 → R2 → M3 → C4 形成首版，P5 与 T6 可互换。默认完成通用�
 
 仓库根运行 `python3 tools/audit.py` 和 `git diff --check 983cbe4 HEAD`。脚本检查站内链接、入口可达性、索引与模块、依赖无环、通用阶段隔离、估时、提示词分支、岗位条款与用例编号。外部网页单独核查，不由脚本保证持续可达。检查结果记录在下方。
 
-这是课程与文档审计。没有代学员部署 Docker、运行 ROS、Gazebo 或任何第三方演示，没有测试真机、投递或生成学员成绩。课程参数需要实测校正。回到旧版时先保存工作，在干净工作区执行 `git switch main`；固定重看原始基线可用 `git show 983cbe4:README.md`。无需删分支或强制重置。
+这是课程与文档审计。没有代学员部署 Docker、运行 ROS、Gazebo 或任何第三方演示，没有测试真机、投递或生成学员成绩。课程参数需要实测校正。原始基线可用 `git show 983cbe4:README.md` 查阅。
 
 **实际结果**　提交前在本分支执行 [审计脚本](tools/audit.py) 和 `git diff --cached --check` 通过。29 份 Markdown 全部可从 README 到达，115 个站内链接有效。10 个模块依赖无环，10 个选修入口、5 项需求、10 个用例设计、11 条岗位映射、4 段分支提示及 E1 未开始指针通过检查。另在临时副本注入断链、前置错配、提示词误指 main、空证据却标已验证、通用课混入公司要求、条款错号、依赖成环七种错误，全部被检出。检查的是课程设计，未执行这 10 个 ROS 用例。
+
+## 2026-12-29 · V3 作为默认课程
+
+`main` 现在使用 V3。原主线完整保存在 [archive/v2-20261229](https://github.com/Mojiu13/ros2_/tree/archive/v2-20261229)，对应 [d7f2247](https://github.com/Mojiu13/ros2_/commit/d7f2247f9dc425718acd26c5db04dd21f97e15f5)。上面的首次交付数据只描述当时的版本。当前导航、启动提示和按模块选择工具的规则随主线验收。未将任何机器预跑或旧进度折算为学习成绩。

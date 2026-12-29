@@ -5,7 +5,7 @@ import re
 from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parents[1]
-BRANCH = "curriculum/v3-ai-native"
+BRANCH = "main"
 docs = {p.relative_to(ROOT).as_posix(): p.read_text(encoding="utf-8")
         for p in ROOT.rglob("*.md")
         if p.relative_to(ROOT).parts[0] in ("core", "projects", "docs", "electives", "prompts")
@@ -94,11 +94,18 @@ state = field(r"^- 状态：(.+)$", status, "state")
 check(state in {"未开始", "进行中", "已验证", "待复验"}, "invalid state")
 check(state != "已验证" or "暂无 V3 记录" not in status, "missing evidence")
 prompts = re.findall(r"~~~text\n(.*?)\n~~~", docs["prompts/START.md"], re.S)
-check(len(prompts) == 4 and all(BRANCH in p and "Mojiu13/ros2_" in p for p in prompts),
+check(len(prompts) == 4 and all(f"的 {BRANCH} 分支" in p and "Mojiu13/ros2_" in p for p in prompts),
       "prompt branch")
 for p in prompts:
     for path in re.findall(r"[a-zA-Z0-9_/]+\.md", p):
         check(path in docs, f"prompt: {path}")
+protocol = docs["prompts/TEACHING_PROTOCOL.md"]
+routes = re.findall(r"^\| ([A-Z]\d+) \|", protocol, re.M)
+check(len(routes) == len(modules) and set(routes) == set(modules), "tool coverage")
+for tool in ("ros2-course-runs", "ros2-dev-toolbox", "robotics-visual-lab", "ros2-fault-lab"):
+    check(tool in protocol, f"missing course tool: {tool}")
+check("prompts/MASTER_CONTROL.md" in docs["AGENTS.md"]
+      and "TEACHING_PROTOCOL.md" in docs["prompts/MASTER_CONTROL.md"], "learning entry")
 requirements = re.findall(r"^\| (REQ-\d+) ", docs["projects/CELL.md"], re.M)
 check(requirements == [f"REQ-{i}" for i in range(1, 6)], "project requirements")
 cases = re.findall(r"^\| (TC-\d+) ", docs["projects/TESTS.md"], re.M)
