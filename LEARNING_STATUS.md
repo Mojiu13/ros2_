@@ -1,67 +1,17 @@
-# LEARNING STATUS V2｜CORE + DLC + FOUNDATION + RESEARCH
+# V3 学习进度
 
-当前状态：Not Started。起点：`ENV-01`。
+- 当前模块：E1
+- 状态：未开始
+- 下一步：在学习者的 Ubuntu 宿主确认当前目录、用户和磁盘余量。尚未核实本机环境或 V3 实践。
+- 证据：暂无 V3 记录
+- 求职：尚无经核实的投递或录用记录，默认通用阶段后启动。
+- 选修：暂无记录
 
-状态只允许 `Not Started`、`In Progress`、`Completed`。只有 `practice + real evidence + report + interview` 全部完成，且本模块有一次合理 Git commit，才可标记 `Completed`。Report 固定为 `docs/modules/<MODULE_ID>/MODULE_REPORT.md`。
+## 历史证据与复用范围
 
-## CORE TO APPLY
+- [旧 R0-M0 记录](https://github.com/Mojiu13/ros2_/blob/2bbdbe7ebeef7839eb497d7b705983689a1400e4/LEARNING_STATUS.md) 留有 Jazzy、Panda 的 RViz Plan/Execute、fake hardware、控制器和动作端点输出。[故障记录](https://github.com/Mojiu13/ros2_/blob/2bbdbe7ebeef7839eb497d7b705983689a1400e4/docs/ERROR_LOG.md) 与 [系统图](https://github.com/Mojiu13/ros2_/blob/2bbdbe7ebeef7839eb497d7b705983689a1400e4/docs/SYSTEM_MAP.md) 可用于辨认问题层次。旧 /root 工作区不能证明当前非 root 挂载可重建。E1 只复验当下环境，C4/A7 只重查要复用的端点与能力。
+- [早期源码](https://github.com/Mojiu13/ros2_/tree/f4ad18f83827a774a9a8f3b47b9513a994f633d3/src) 有 Python 通信、MoveIt 和 TaskNode/ExecutePose。可作 R2、T6、A7 的阅读材料。源码存在不代表通过测试或本人仍能独立修改。V2 状态表未记完成模块，不能推定掌握或要求重刷已能复验的操作。
 
-| Module | Status | Evidence | Report | Interview |
-|---|---|---|---|---|
-| ENV-01 | Not Started | — | — | Not Started |
-| ROS-01 | Not Started | — | — | Not Started |
-| ROS-02 | Not Started | — | — | Not Started |
-| ROS-03 | Not Started | — | — | Not Started |
-| SYS-01 | Not Started | — | — | Not Started |
-| MODEL-01 | Not Started | — | — | Not Started |
-| SIM-01 | Not Started | — | — | Not Started |
-| CTRL-01 | Not Started | — | — | Not Started |
-| CTRL-02 | Not Started | — | — | Not Started |
-| MOVEIT-01 | Not Started | — | — | Not Started |
-| MOVEIT-02 | Not Started | — | — | Not Started |
-| INT-01 | Not Started | — | — | Not Started |
-| APP-01A | Not Started | — | — | Not Started |
-| APP-01B | Not Started | — | — | Not Started |
-| APP-02A | Not Started | — | — | Not Started |
-| DBG-01 | Not Started | — | — | Not Started |
-| DELIVERY-01 | Not Started | — | — | Not Started |
+## 如何更新
 
-## Application Gate
-
-Not Reached。只有 `DELIVERY-01` 完成并通过 `core/APPLICATION_GATE.md` 后才能标记 Reached；DLC 不参与判定。
-
-## CORE AFTER APPLY
-
-| Module | Status | Evidence | Report | Interview |
-|---|---|---|---|---|
-| JOB-01 | Not Started | — | — | Not Started |
-
-## DLC
-
-DLC LOCKED。仅记录明确触发和进入的 DLC；未学 DLC 不是欠债，Required Supporting Knowledge 不得记入 DLC backlog。
-
-| DLC | Status | Trigger evidence |
-|---|---|---|
-| DLC-CONTROL | Locked | — |
-| DLC-MOVEIT | Locked | — |
-| DLC-APP-RECOVERY | Locked | — |
-| DLC-HARDWARE | Locked | — |
-| DLC-TEST | Locked | — |
-| DLC-ENV-ADV | Locked | — |
-| DLC-TOOLS | Locked | — |
-| DLC-ROS-RUNTIME | Locked | — |
-| DLC-ROS-NETWORK | Locked | — |
-| DLC-MODEL-ENGINEERING | Locked | — |
-| DLC-SIM | Locked | — |
-| DLC-SIM-GRAPHICS | Locked | — |
-| DLC-DOC | Locked | — |
-| DLC-DEBUG | Locked | — |
-| DLC-JOB | Locked | — |
-| DLC-CONTROL-LOWLEVEL | Locked | — |
-| DLC-ROBOT-MATH | Locked | — |
-| DLC-ROS-MIDDLEWARE | Locked | — |
-| DLC-MOVEIT-INTERNALS | Locked | — |
-
-## FOUNDATION / RESEARCH（独立可选）
-
-尚未开始；按明确选择记录模块 ID、进度与证据。两条路线不计入 CORE/Gate，不是欠债。入口：`foundation/FOUNDATION_INDEX.md`、`research/RESEARCH_INDEX.md`。
+各字段一行，首段为当前指针。实际操作后才改为“进行中”。本模块有真实实践、证据和本人判断后，在下方追加一行“模块｜已验证或待复验｜版本与证据路径｜本人解释或修改｜限制”，指针移到下一实际目标。未解决时原地写卡点和下一次最小检查。选修另写“ID / 小节 / 证据 / 恢复点”，保留主线指针。不记录身份材料。详见 [教学协议](prompts/TEACHING_PROTOCOL.md)。
